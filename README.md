@@ -16,12 +16,12 @@ Windows 10/11, 64-bit. You don't install anything: it is one `.exe` file.
 ## Start the game
 
 1. Unzip the file (right-click → **Extract All...**).
-2. Open the folder and double-click **PlankAndHearth.exe**.
-3. Windows may show **"Windows protected your PC"**. The game is new and not signed, so Windows doesn't know it
-   yet. Click **More info**, then **Run anyway**.
-4. On PCs with **Smart App Control** switched on, Windows may block the game with no "Run anyway" button
-   (Smart App Control only allows signed or well-known programs). The game can't run on such a PC unless Smart
-   App Control is turned off. That is a security setting, so only turn it off if you want to.
+2. Open the folder and double-click **PlankAndHearth.exe**. Keep **PlankAndHearth.pck** next to it: that file is
+   the game itself.
+3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**.
+
+`PlankAndHearth.exe` is the official, unmodified Godot Engine 4.7.2 player (MIT license, see `LICENSE_Godot.txt`).
+Windows already knows that file, so the game also starts on PCs with Smart App Control switched on.
 
 Your saves and settings are kept in `%APPDATA%\Godot\app_userdata\ClaudeGame\`. F12 saves a screenshot to the
 `screenshots` folder there.
